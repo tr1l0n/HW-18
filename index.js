@@ -55,3 +55,19 @@ let makeList = images.map(element => {
 
 
 listImg.insertAdjacentHTML('afterbegin', makeList);
+
+
+let value = document.querySelector('#value');
+let btnMin = document.querySelector('button[data-action="decrement"]');
+let btnAdd = document.querySelector('button[data-action="increment"]');
+let total = 0;
+function add() {
+    total += 1;
+    value.textContent = total;
+}
+function min() {
+    total -= 1;
+    value.textContent = total;
+}
+btnAdd.addEventListener('click', add);
+btnMin.addEventListener('click', min);
